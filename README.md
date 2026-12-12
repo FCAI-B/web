@@ -5,7 +5,7 @@
 ```diff
 + Online Link 1: https://meet.google.com/xue-pmtn-kvr 
 + Online Link 2: https://meet.google.com/tic-vqeo-hwj
-- Our next Lecture will be online next Saturday, 05 Dec, at 7:30 pm
+- Our next Lecture will be online next Saturday, 12 Dec, at 7:30 pm
 
 
 ```
