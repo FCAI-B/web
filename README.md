@@ -2,19 +2,18 @@
 # Web
 
 ### Required Tasks (Please do the following)
-- Lab 8.1: Migrating a Web Application to Docker Containers
-- Lab 8.2: Running Containers on a Managed Service
-  
 ```diff
+* Lab 8.1: Migrating a Web Application to Docker Containers
+* Lab 8.2: Running Containers on a Managed Service
 - Deadline is 29 Dec
 ```  
 ---
 
-## Online Links: Saturday at 7:30 pm
+## Online Links: Thursday at 08:00 pm
 ```diff
 + Online Link 1: https://meet.google.com/xue-pmtn-kvr 
 + Online Link 2: https://meet.google.com/tic-vqeo-hwj
-- Our next Lecture will be online next Saturday, at 7:30 pm
+- Our next Lecture will be online next Thursday (24 Dec.) at 8:00 pm
 ```
 ---
 
@@ -40,6 +39,7 @@
 + Our next Lecture will be in the faculty next Saturday, 31 Oct
 + The midterm exam includes lectures 1, 2, and 3.
 - The midterm exam will include an HTML question.
+- Our next Lecture will be online next Saturday, at 7:30 pm
 ```
 -->
 
