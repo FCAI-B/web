@@ -6,8 +6,7 @@
 - Lab 8.2: Running Containers on a Managed Service
   
 ```diff
-- I will add those who have sent their complete data soon, Insha Allah
-+ Deadline extended for another week
+- Deadline is 29 Dec
 ```  
 ---
 
