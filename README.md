@@ -1,4 +1,7 @@
-
+<!--
+- Lab 6.1: Developing REST APIs with API Gateway
+- Lab 7.1: Creating Lambda Functions Using the AWS SDK for Python
+-->
 # Web
 
 ### Required Tasks (Please do the following)
