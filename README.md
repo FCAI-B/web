@@ -6,6 +6,13 @@
 
 ### Required Tasks (Please do the following)
 ```diff
+* Lab 6.1: Developing REST APIs with API Gateway
+* Lab 7.1: Creating Lambda Functions Using the AWS SDK for Python- Deadline is 29 Dec
+- Deadline is 8 Jan
+```  
+
+
+```diff
 * Lab 8.1: Migrating a Web Application to Docker Containers
 * Lab 8.2: Running Containers on a Managed Service
 - Deadline is 29 Dec
