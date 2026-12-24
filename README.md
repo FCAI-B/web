@@ -7,7 +7,7 @@
 ### Required Tasks (Please do the following)
 ```diff
 * Lab 6.1: Developing REST APIs with API Gateway
-* Lab 7.1: Creating Lambda Functions Using the AWS SDK for Python- Deadline is 29 Dec
+* Lab 7.1: Creating Lambda Functions Using the AWS SDK for Python
 - Deadline is 8 Jan
 ```  
 
